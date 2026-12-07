@@ -1,6 +1,8 @@
 package agh.po.lab3;
 
 import org.junit.Test;
+import java.util.Map;
+import java.util.HashMap;
 
 import static org.junit.Assert.*;
 public class CodingBatTest {
@@ -24,7 +26,7 @@ public class CodingBatTest {
             assertEquals(18, cb1.sum67(new int[]{2, 7, 6, 2, 6, 7, 2, 7}));
 
         }
-    }
+
 
 
 @Test

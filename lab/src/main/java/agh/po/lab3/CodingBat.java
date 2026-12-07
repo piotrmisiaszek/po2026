@@ -1,4 +1,5 @@
     package agh.po.lab3;
+    import java.util.Map;
 
     public class CodingBat {
         public boolean array123(int[] nums) {
